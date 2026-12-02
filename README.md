@@ -1,4 +1,12 @@
-## Oi! Me chamo Hitalo
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:4FC08D&height=160&section=header&text=Hitalo&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Cientista%20da%20Computa%C3%A7%C3%A3o&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Hitalo, cientista da computação" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=00ADD8&center=true&vCenter=true&width=420&lines=Go+no+backend;Vue+e+Nuxt+no+frontend;Teresina%2C+PI" alt="Go no backend, Vue e Nuxt no frontend, Teresina, PI" />
+
+</div>
+
+### Oi! Me chamo Hitalo
 
 Cientista da computação, de Teresina (PI). Trabalho na Contreina, desenvolvendo os sistemas internos que usamos no atendimento a prefeituras e câmaras municipais. No dia a dia escrevo Go no backend e Vue/Nuxt no frontend.
 
@@ -23,8 +31,14 @@ Também tem os repositórios de estudo: [exercicios-academicos-java](https://git
 
 ### Ferramentas que mais uso
 
+<div align="center">
+
 [![Ferramentas](https://skillicons.dev/icons?i=go,vue,nuxtjs,ts,python,ruby,rails,postgres,sqlite,docker,linux,git)](https://github.com/HitaloYo)
+
+</div>
 
 ### Contato
 
 hitalofb@protonmail.com
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4FC08D,100:00ADD8&height=100&section=footer&animation=fadeIn" width="100%" alt="" />
