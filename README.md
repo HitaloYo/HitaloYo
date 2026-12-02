@@ -52,8 +52,8 @@ Esses projetos são privados. Os daqui são mais antigos, a maioria da faculdade
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,vue,nuxtjs,ts,tailwind,python,ruby,rails,postgres,sqlite,redis,docker,linux,git,githubactions,nodejs&perline=8&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=go,vue,nuxtjs,ts,tailwind,python,ruby,rails,postgres,sqlite,redis,docker,linux,git,githubactions,nodejs&perline=8&theme=light" alt="Go, Vue, Nuxt, TypeScript, Tailwind, Python, Ruby, Rails, PostgreSQL, SQLite, Redis, Docker, Linux, Git, GitHub Actions, Node.js" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Cvue%2Cnuxtjs%2Cts%2Ctailwind%2Cpython%2Cruby%2Crails%2Cpostgres%2Csqlite%2Credis%2Cdocker%2Clinux%2Cgit%2Cgithubactions%2Cnodejs&perline=8&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=go%2Cvue%2Cnuxtjs%2Cts%2Ctailwind%2Cpython%2Cruby%2Crails%2Cpostgres%2Csqlite%2Credis%2Cdocker%2Clinux%2Cgit%2Cgithubactions%2Cnodejs&perline=8&theme=light" alt="Go, Vue, Nuxt, TypeScript, Tailwind, Python, Ruby, Rails, PostgreSQL, SQLite, Redis, Docker, Linux, Git, GitHub Actions, Node.js" />
   </picture>
 </p>
 
